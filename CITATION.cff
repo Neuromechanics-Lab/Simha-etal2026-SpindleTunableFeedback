@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Code for: Biophysical muscle spindle model recovers recorded gamma motor activity and predicts its role in locomotor feedback"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: Simha
+    given-names: Surabhi N.
+    orcid: "https://orcid.org/0000-0001-5402-8998"
+  - family-names: Sawicki
+    given-names: Gregory S.
+    orcid: "https://orcid.org/0000-0002-5588-6297"
+  - family-names: Cope
+    given-names: Timothy C.
+    orcid: "https://orcid.org/0000-0001-8835-8055"
+  - family-names: Ting
+    given-names: Lena H.
+    orcid: "https://orcid.org/0000-0001-6854-9444"
+repository-code: "https://github.com/Neuromechanics-Lab/Simha-etal2026-SpindleTunableFeedback"
+# TODO: add the paper's DOI under preferred-citation once PNAS assigns it.
+preferred-citation:
+  type: article
+  title: "Biophysical muscle spindle model recovers recorded gamma motor activity and predicts its role in locomotor feedback"
+  authors:
+    - family-names: Simha
+      given-names: Surabhi N.
+      orcid: "https://orcid.org/0000-0001-5402-8998"
+    - family-names: Sawicki
+      given-names: Gregory S.
+      orcid: "https://orcid.org/0000-0002-5588-6297"
+    - family-names: Cope
+      given-names: Timothy C.
+      orcid: "https://orcid.org/0000-0001-8835-8055"
+    - family-names: Ting
+      given-names: Lena H.
+      orcid: "https://orcid.org/0000-0001-6854-9444"
+  journal: "Proceedings of the National Academy of Sciences"
+  year: 2026
+references:
+  - type: software
+    title: "Muscle Spindle Model — Interactive Tutorial"
+    authors:
+      - family-names: Simha
+        given-names: Surabhi N.
+        orcid: "https://orcid.org/0000-0001-5402-8998"
+    year: 2026
+    doi: "10.5281/zenodo.21774146"
+  - type: data
+    title: "Data for: Biophysical muscle spindle model recovers recorded gamma motor activity and predicts its role in locomotor feedback"
+    authors:
+      - family-names: Simha
+        given-names: Surabhi N.
+        orcid: "https://orcid.org/0000-0001-5402-8998"
+      - family-names: Sawicki
+        given-names: Gregory S.
+        orcid: "https://orcid.org/0000-0002-5588-6297"
+      - family-names: Cope
+        given-names: Timothy C.
+        orcid: "https://orcid.org/0000-0001-8835-8055"
+      - family-names: Ting
+        given-names: Lena H.
+        orcid: "https://orcid.org/0000-0001-6854-9444"
+    year: 2026
+    doi: "10.5281/zenodo.25112266"

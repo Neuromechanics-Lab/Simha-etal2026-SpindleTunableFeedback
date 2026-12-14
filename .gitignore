@@ -1,0 +1,17 @@
+# Data are deposited separately (see data/README.md); keep only the READMEs
+data/**/*
+!data/**/
+!data/**/README.md
+# the activation curve is a small model input: keep it with the code
+!data/model/ActCurveSim120260814.mat
+
+# Generated figures
+figures/output/*
+!figures/output/README.md
+
+# MATLAB / OS
+*.asv
+*.m~
+*.autosave
+.DS_Store
+._*
